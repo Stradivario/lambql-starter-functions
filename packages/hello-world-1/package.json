@@ -1,0 +1,17 @@
+{
+  "name": "hello-world-1",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "npx gcli start",
+    "build": "npx gcli build",
+    "deploy": "npx gcli lambda:update",
+    "create": "npx gcli lambda:create",
+    "lint": "npx eslint ./src",
+    "lint-fix": "npx eslint ./src --fix"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "25.2.2"
+  }
+}

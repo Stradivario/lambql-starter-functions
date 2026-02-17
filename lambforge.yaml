@@ -1,0 +1,10 @@
+environment:
+  name: nodejs
+  image: rxdi/fission-node:0.0.14
+  builder: rxdi/fission-node-builder:1.0.5
+  poolSize: 0
+  minCpu: 0
+  maxCpu: 0
+  minMemory: 0
+  maxMemory: 0
+  region: EU_CENTRAL

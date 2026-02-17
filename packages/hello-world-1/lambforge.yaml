@@ -1,0 +1,35 @@
+function:
+  name: hello-world-1
+  route: hello-world-1
+  file: ./src/main.ts
+  script: build.sh
+  package: package.json
+  params: []
+  config: ''
+  secrets: []
+  env: nodejs
+  network: ['public']
+  method: ['GET']
+  uploadAsZip: true
+  scaleOptions:
+    minCpu: 30
+    maxCpu: 500
+    minMemory: 32
+    maxMemory: 192
+    minScale: 1
+    maxScale: 3
+    targetCpu: 80
+    executorType: newdeploy
+    idleTimeout: 120
+    concurrency: 1
+    functionTimeout: 60
+    specializationTimeout: 120
+
+options:
+  bundler:
+    watch: ['src']
+    outfile: 'index.js'
+    bundle: true
+    minify: false
+    target: node24
+    external: []

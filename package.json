@@ -1,0 +1,40 @@
+{
+  "name": "lambq-starter-functions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build:docs": "lerna exec --parallel --no-bail -- yarn build:docs",
+    "lint-all": "lerna exec --parallel -- yarn lint",
+    "bootstrap": "lerna bootstrap --use-workspaces",
+    "build-depends": "lerna exec --parallel -- yarn build-depends",
+    "build-all": "lerna exec --parallel -- npx yarn build",
+    "publish-all": "lerna publish from-git --yes",
+    "deploy:changed": "node scripts/deploy-changed.js",
+    "deploy:all": "lerna exec --concurrency 1 -- npx gcli lambda:update",
+    "patch:force": "npx lerna version patch --force-publish",
+    "env:create": "npx gcli environment:create",
+    "env:update": "npx gcli environment:update",
+    "env:delete": "npx gcli environment:delete",
+    "env:get": "npx gcli environment:get"
+  },
+  "devDependencies": {
+    "@gapi/gcli": "^1.8.201",
+    "@types/node": "25.2.3",
+    "@typescript-eslint/eslint-plugin": "^8.56.0",
+    "@typescript-eslint/parser": "^8.56.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "husky": "^9.1.7",
+    "lerna": "^6.5.1",
+    "prettier": "^3.8.1",
+    "yarn": "1.22.22",
+    "typescript": "^5.9.3"
+  }
+}

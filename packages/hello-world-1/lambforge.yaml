@@ -25,6 +25,11 @@ function:
     functionTimeout: 60
     specializationTimeout: 120
 
+triggers:
+  time:
+    triggerName: time-trigger
+    cron: '@every 1h30m10s'
+
 options:
   bundler:
     watch: ['src']

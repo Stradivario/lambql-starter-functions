@@ -64,10 +64,10 @@
     "@eslint/core" "^1.1.0"
     levn "^0.4.1"
 
-"@gapi/gcli@^1.8.201":
-  version "1.8.201"
-  resolved "https://registry.yarnpkg.com/@gapi/gcli/-/gcli-1.8.201.tgz#d0f4577a58adf0f72a73f27dcc60f3f1d7634364"
-  integrity sha512-XkbyVcxhnBzXbHqcw/6wVP/n5Yk5s5aME8Iy3DU4Im1MnAjo0u9KiZpQ4nTEbuGVt5q56z0As6lZWL9Fv5ob4g==
+"@gapi/gcli@^1.8.202":
+  version "1.8.202"
+  resolved "https://registry.yarnpkg.com/@gapi/gcli/-/gcli-1.8.202.tgz#c3708e1cb7a835260e38cfa745e365abf0896689"
+  integrity sha512-6+bUxRW0zMioN/+8J8LakDDcuYeJV12pHtuz4f4uo5191/Jrt0Ve00YBmXrjbiFPwv8D7yHx5C5RgH2jGyjA5A==
 
 "@gar/promisify@^1.1.3":
   version "1.1.3"
